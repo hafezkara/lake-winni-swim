@@ -2,18 +2,18 @@
   "source": "EPA CyAN (Sentinel-3 OLCI satellite, weekly max)",
   "sourceUrl": "https://www.epa.gov/water-research/cyanobacteria-assessment-network-cyan",
   "note": "Cell concentrations are satellite estimates of cyanobacteria, not direct water samples. Use as a lake-wide screening signal, not a substitute for posted advisories.",
-  "fetchedAt": "2026-11-10T18:32:12.821Z",
+  "fetchedAt": "2026-11-17T19:40:46.531Z",
   "points": [
     {
       "area": "The Broads (Center)",
       "lat": 43.65,
       "lng": -71.3,
       "locationName": "Melvin Island",
-      "cellConcentration": 50118.723,
-      "maxCellConcentration": 50118.723,
-      "imageDate": "10-31-2026 04:00:00:0 UTC",
-      "imageDateLong": 1793419200000,
-      "validCellsCount": 4
+      "cellConcentration": 102801.63,
+      "maxCellConcentration": 205116.2,
+      "imageDate": "11-16-2026 05:00:00:0 UTC",
+      "imageDateLong": 1794805200000,
+      "validCellsCount": 6
     },
     {
       "area": "Alton Bay",
@@ -66,11 +66,11 @@
       "lat": 43.685,
       "lng": -71.31,
       "locationName": "Haley Point",
-      "cellConcentration": 89536.48,
-      "maxCellConcentration": 89536.48,
-      "imageDate": "10-17-2026 04:00:00:0 UTC",
-      "imageDateLong": 1792209600000,
-      "validCellsCount": 3
+      "cellConcentration": 108642.56,
+      "maxCellConcentration": 108642.56,
+      "imageDate": "11-16-2026 05:00:00:0 UTC",
+      "imageDateLong": 1794805200000,
+      "validCellsCount": 1
     },
     {
       "area": "Paugus & Weirs Bay",
@@ -88,10 +88,10 @@
       "lat": 43.678,
       "lng": -71.3,
       "locationName": "Store Island",
-      "cellConcentration": 17060.824,
-      "maxCellConcentration": 111686.32,
-      "imageDate": "10-31-2026 04:00:00:0 UTC",
-      "imageDateLong": 1793419200000,
+      "cellConcentration": 263026.8,
+      "maxCellConcentration": 432513.84,
+      "imageDate": "11-16-2026 05:00:00:0 UTC",
+      "imageDateLong": 1794805200000,
       "validCellsCount": 4
     }
   ]
