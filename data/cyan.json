@@ -2,18 +2,18 @@
   "source": "EPA CyAN (Sentinel-3 OLCI satellite, weekly max)",
   "sourceUrl": "https://www.epa.gov/water-research/cyanobacteria-assessment-network-cyan",
   "note": "Cell concentrations are satellite estimates of cyanobacteria, not direct water samples. Use as a lake-wide screening signal, not a substitute for posted advisories.",
-  "fetchedAt": "2026-12-08T22:16:04.616Z",
+  "fetchedAt": "2026-12-16T04:58:17.519Z",
   "points": [
     {
       "area": "The Broads (Center)",
       "lat": 43.65,
       "lng": -71.3,
       "locationName": "Melvin Island",
-      "cellConcentration": 100000.01,
-      "maxCellConcentration": 210862.81,
-      "imageDate": "12-05-2026 05:00:00:0 UTC",
-      "imageDateLong": 1796446800000,
-      "validCellsCount": 9
+      "cellConcentration": 12246.161,
+      "maxCellConcentration": 42461.957,
+      "imageDate": "12-12-2026 05:00:00:0 UTC",
+      "imageDateLong": 1797051600000,
+      "validCellsCount": 3
     },
     {
       "area": "Alton Bay",
@@ -55,11 +55,11 @@
       "lat": 43.722,
       "lng": -71.378,
       "locationName": "Town of Moultonborough",
-      "cellConcentration": 39084.09,
-      "maxCellConcentration": 285759.06,
-      "imageDate": "10-31-2026 04:00:00:0 UTC",
-      "imageDateLong": 1793419200000,
-      "validCellsCount": 3
+      "cellConcentration": 16595.87,
+      "maxCellConcentration": 147231.25,
+      "imageDate": "12-12-2026 05:00:00:0 UTC",
+      "imageDateLong": 1797051600000,
+      "validCellsCount": 5
     },
     {
       "area": "Harilla Landing (Long Island)",
@@ -88,10 +88,10 @@
       "lat": 43.678,
       "lng": -71.3,
       "locationName": "Store Island",
-      "cellConcentration": 229086.78,
-      "maxCellConcentration": 229086.78,
-      "imageDate": "12-06-2026 05:00:00:0 UTC",
-      "imageDateLong": 1796533200000,
+      "cellConcentration": 25118.863,
+      "maxCellConcentration": 32210.688,
+      "imageDate": "12-12-2026 05:00:00:0 UTC",
+      "imageDateLong": 1797051600000,
       "validCellsCount": 2
     }
   ]
