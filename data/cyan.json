@@ -2,18 +2,18 @@
   "source": "EPA CyAN (Sentinel-3 OLCI satellite, weekly max)",
   "sourceUrl": "https://www.epa.gov/water-research/cyanobacteria-assessment-network-cyan",
   "note": "Cell concentrations are satellite estimates of cyanobacteria, not direct water samples. Use as a lake-wide screening signal, not a substitute for posted advisories.",
-  "fetchedAt": "2026-12-16T04:58:17.519Z",
+  "fetchedAt": "2026-12-22T17:53:10.381Z",
   "points": [
     {
       "area": "The Broads (Center)",
       "lat": 43.65,
       "lng": -71.3,
       "locationName": "Melvin Island",
-      "cellConcentration": 12246.161,
-      "maxCellConcentration": 42461.957,
-      "imageDate": "12-12-2026 05:00:00:0 UTC",
-      "imageDateLong": 1797051600000,
-      "validCellsCount": 3
+      "cellConcentration": 97274.72,
+      "maxCellConcentration": 337287.3,
+      "imageDate": "12-19-2026 05:00:00:0 UTC",
+      "imageDateLong": 1797656400000,
+      "validCellsCount": 7
     },
     {
       "area": "Alton Bay",
@@ -66,33 +66,33 @@
       "lat": 43.685,
       "lng": -71.31,
       "locationName": "Haley Point",
-      "cellConcentration": 28840.316,
-      "maxCellConcentration": 54450.26,
-      "imageDate": "12-03-2026 05:00:00:0 UTC",
-      "imageDateLong": 1796274000000,
-      "validCellsCount": 4
+      "cellConcentration": 25118.863,
+      "maxCellConcentration": 77983.01,
+      "imageDate": "12-19-2026 05:00:00:0 UTC",
+      "imageDateLong": 1797656400000,
+      "validCellsCount": 3
     },
     {
       "area": "Paugus & Weirs Bay",
       "lat": 43.62,
       "lng": -71.455,
       "locationName": "Spindle Point",
-      "cellConcentration": 23768.402,
-      "maxCellConcentration": 121338.88,
-      "imageDate": "10-31-2026 04:00:00:0 UTC",
-      "imageDateLong": 1793419200000,
-      "validCellsCount": 4
+      "cellConcentration": 18535.316,
+      "maxCellConcentration": 57543.996,
+      "imageDate": "12-19-2026 05:00:00:0 UTC",
+      "imageDateLong": 1797656400000,
+      "validCellsCount": 5
     },
     {
       "area": "19 Mile Bay / Tuftonboro",
       "lat": 43.678,
       "lng": -71.3,
       "locationName": "Store Island",
-      "cellConcentration": 25118.863,
-      "maxCellConcentration": 32210.688,
-      "imageDate": "12-12-2026 05:00:00:0 UTC",
-      "imageDateLong": 1797051600000,
-      "validCellsCount": 2
+      "cellConcentration": 178648.75,
+      "maxCellConcentration": 293764.97,
+      "imageDate": "12-19-2026 05:00:00:0 UTC",
+      "imageDateLong": 1797656400000,
+      "validCellsCount": 4
     }
   ]
 }
