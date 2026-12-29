@@ -2,18 +2,18 @@
   "source": "EPA CyAN (Sentinel-3 OLCI satellite, weekly max)",
   "sourceUrl": "https://www.epa.gov/water-research/cyanobacteria-assessment-network-cyan",
   "note": "Cell concentrations are satellite estimates of cyanobacteria, not direct water samples. Use as a lake-wide screening signal, not a substitute for posted advisories.",
-  "fetchedAt": "2026-12-22T17:53:10.381Z",
+  "fetchedAt": "2026-12-29T18:38:15.852Z",
   "points": [
     {
       "area": "The Broads (Center)",
       "lat": 43.65,
       "lng": -71.3,
       "locationName": "Melvin Island",
-      "cellConcentration": 97274.72,
-      "maxCellConcentration": 337287.3,
-      "imageDate": "12-19-2026 05:00:00:0 UTC",
-      "imageDateLong": 1797656400000,
-      "validCellsCount": 7
+      "cellConcentration": 47424.2,
+      "maxCellConcentration": 111686.32,
+      "imageDate": "12-26-2026 05:00:00:0 UTC",
+      "imageDateLong": 1798261200000,
+      "validCellsCount": 4
     },
     {
       "area": "Alton Bay",
@@ -88,11 +88,11 @@
       "lat": 43.678,
       "lng": -71.3,
       "locationName": "Store Island",
-      "cellConcentration": 178648.75,
-      "maxCellConcentration": 293764.97,
-      "imageDate": "12-19-2026 05:00:00:0 UTC",
-      "imageDateLong": 1797656400000,
-      "validCellsCount": 4
+      "cellConcentration": 346736.84,
+      "maxCellConcentration": 346736.84,
+      "imageDate": "12-26-2026 05:00:00:0 UTC",
+      "imageDateLong": 1798261200000,
+      "validCellsCount": 2
     }
   ]
 }
